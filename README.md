@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on<br>Cybersecurity projects, AI-powered investigation tools, and threat detection frameworks.<br><br>🤝 I'm looking to collaborate on  <br>Cybersecurity research, Blue Team operations, OSINT investigations, and AI-driven security solutions.<br><br>🆘 I'm looking for help with<br>Advanced SOC operations, Threat Intelligence, SIEM engineering, and cybersecurity automation.<br><br>🌱 I'm currently learning <br>Splunk, Microsoft Sentinel, Digital Forensics, Threat Hunting, AI Agents, and Cloud Security.<br><br>💬 Ask me about  <br>Cybercrime Investigation, OSINT, Threat Intelligence, Incident Response, Phishing Analysis, and Network Security.<br><br>⚡ Fun fact  <br>Cybersecurity by profession, problem-solving by passion, and football by heart. Always curious, always learning!
+🔭 I'm currently working in<br>Maharashtra Cyber, AI-powered investigation tools, and threat detection frameworks.<br><br>🤝 I'm looking to collaborate on  <br>Cybersecurity research, Blue Team operations, OSINT investigations, and AI-driven security solutions.<br><br>🆘 I'm looking for help with<br>Advanced SOC operations, Threat Intelligence, SIEM engineering, and cybersecurity automation.<br><br>🌱 I'm currently learning <br>Splunk, Microsoft Sentinel, Digital Forensics, Threat Hunting, AI Agents, and Cloud Security.<br><br>💬 Ask me about  <br>Cybercrime Investigation, OSINT, Threat Intelligence, Incident Response, Phishing Analysis, and Network Security.<br><br>⚡ Fun fact  <br>Cybersecurity by profession, problem-solving by passion, and football by heart. Always curious, always learning!
 
 
 ## 🌐 Socials:
@@ -12,14 +12,6 @@
 ![](https://streak-stats.demolab.com/?user=Shantanugamre&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Shantanugamre&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Shantanugamre&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Shantanugamre&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=Shantanugamre&icon=0&color=0)](https://visitcount.itsvg.in)
 
 
   
